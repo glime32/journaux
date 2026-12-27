@@ -33,6 +33,8 @@ Les modules cachent les mots de passe, jetons, adresses e-mail et titres de page
 
 ## Installer
 
+**Télécharger :** [dernière version](https://github.com/glime32/journaux/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/journaux
 cd journaux
